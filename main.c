@@ -3,18 +3,24 @@
 int main(void)
 {
     int n;
-    int i;
-    int sum = 0;
+    long long sum = 0;
+    long long i;
+
     scanf("%d", &n);
-    if (n <= 0)
+
+    if (n < 0)
     {
         printf("NG");
         return 0;
     }
-    for (i = 1; i < n; i++)
+
+    for (i = 1; i <= n; i++)
     {
         sum += i;
     }
-    printf("%d", sum);
+
+    printf("%lld", sum);
+
     return 0;
 }
+
